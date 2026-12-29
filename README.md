@@ -71,7 +71,6 @@ ty_password = abcdefg&hijklmn
 
 ```
 ⛅️ 天翼云盘签到汇总
-
 签到结果：✅ +70M
 ```
 
